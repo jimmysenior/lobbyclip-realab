@@ -137,6 +137,12 @@ Media-generating AI tools help workers with tasks like generating and editing im
 - Example industries: Design, education, marketing
 - Stand-alone or integrated: Integrated
 
+
+[LobbyClip](https://www.lobbyclip.com/)
+
+- Description: Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
+- Stand-alone or integrated: Stand-alone hosted web product
+
 [Runway](https://runwayml.com/)
 
 - Description: Runway can generate a new video from a text prompt or edit an existing video’s style or focus area, and remove people or other elements.
